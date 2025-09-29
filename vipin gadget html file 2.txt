@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Smartwatch</h1> <!--it used for heading-->
+    <hr>
+    <p>A smartwatch is a wearable device that combines the functionality of a traditional watch with advanced features such as fitness tracking, notifications, and app integration. Smartwatches often connect to smartphones via Bluetooth to provide real-time updates and access to various applications.</p><!--it used for paragraph-->
+    <hr>
+    <h2>Smartwatch</h2>
+    <img src="https://img-prd-pim.poorvika.com/cdn-cgi/image/width=500,height=500,quality=75/product/apple-watch-ultra-2-gps-cellular-titanium-case-with-titanium-milanese-loop-small-black-49mm-mx4w3hn-a-left-view.png" alt="Smartwatch" width="300" height="300"><!--it used for image--> <br>
+    <u>features of Smartwatch</u>
+    <ul><!--it used for unordered list-->
+        <li>Fitness Tracking (Steps, Heart Rate, Sleep)</li>
+        <li>Notifications (Calls, Messages, Emails)</li>
+        <li>Customizable Watch Faces</li>
+        <li>GPS and Navigation</li>
+        <li>Music Control and Storage</li>
+        <li>Water Resistance</li>
+        <li>Voice Assistants (e.g., Siri, Google Assistant)</li>
+        <li>Health Monitoring (ECG, Blood Oxygen Levels)</li>
+    </ul>
+    <p>Smartwatches are popular for their convenience and ability to keep users connected while on the go, making them ideal for fitness enthusiasts and tech-savvy individuals alike.</p>
+    <a href="https://www.amazon.in/dp/B0B6W2Z9F8?ref_=Oct_d_omg_d_1511451031_sims_1_3&pf_rd_r=Q2XH6Z5Z5Z5Z5Z5Z5Z5&pf_rd_p=12345678-1234-1234-1234-123456789012&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&pf_rd_i=desktop">Buy Now</a> <!--it used for link-->
+    <hr>
+    
+</body>
+</html>s

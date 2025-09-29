@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<>
+    <h1>Gadgets</h1> <!--it used for heading-->
+    <hr>
+    <p>Smartphones are handheld devices that combine mobile phone capabilities with advanced computing features. They typically include a touchscreen interface, internet connectivity, and a variety of applications for communication, entertainment, and productivity.</p><!--it used for paragraph-->
+    <hr>
+    <h2>Smartphone</h2>
+    <img src="https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/resize-w:450/ochebIQs49-vivo-x200pro-494493509-i-1-1200wx1200h.jpeg" alt="Smartphone" width="300" height="300"><!--it used for image--> <br>
+    <u>features of smartsphones</u>
+    <ul><!--it used for unordered list-->
+        <li>Touchscreen Display</li>
+        <li>Internet Connectivity (Wi-Fi, 4G/5G)</li>
+        <li>Camera (Front and Rear)</li>
+        <li>App Store Access</li>
+        <li>GPS Navigation</li>
+        <li>Bluetooth and NFC</li>
+        <li>Voice Assistants (e.g., Siri, Google Assistant)</li>
+        <li>Multimedia Capabilities (Music, Video, Games)</li>
+    </ul>
+    <p>The smartphone can take the image like a DSLR which have to much depth in the image and clearity</p>
+    <a href="https://www.flipkart.com/vivo-x200-pro-5g-titanium-grey-512-gb/p/itm1e8383eef06a4"
+<a href="https://www.flipkart.com/vivo-x200-pro-5g-titanium-grey-512-gb/p/itm1e8383eef06a4">click here to see the features</a> <!--it used for link-->
+    <hr>
+    <h2>Laptop</h2>
+    <img src="https://m.media-amazon.com/images/I/71jG+e7roXL._SL1500_.jpg" alt="Laptop" width="300" height="300"><!--it used for image--> <br>
+    <u>features of Laptop</u>
+    <ol><!--it used for unordered list-->
+        <li>Portability</li>
+        <li>Variety of Sizes and Configurations</li>
+        <li>Powerful Performance</li>
+        <li>Multiple Connectivity Options (USB, HDMI, Wi-Fi)</li>
+        <li>Long Battery Life</li>
+        <li>Built-in Webcam and Microphone</li>
+        <li>Operating System Choices (Windows, macOS, Linux)</li>
+        <li>Upgradeable Components (RAM, Storage)</li>
+    </ol><!--it used for ordered list-->
+    <p>Laptops are versatile devices suitable for a wide range of tasks, from basic web browsing to intensive gaming and professional work.</p>
+    <a href="https://www.amazon.in/dp/B0B6W2Z9F8?ref_=Oct_d_omg_d_1511451031_sims_1_3&pf_rd_r=Q2XH6Z5Z5Z5Z5Z5Z5Z5&pf_rd_p=12345678-1234-1234-1234-123456789012&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&pf_rd_i=desktop">Buy Now</a> <!--it used for link-->
+    <hr>
+    click here to see the features of smartwatch
+    <a href="http://127.0.0.1:3002/smartwatch.html?serverWindowId=e01857fc-4cb3-4bc9-853e-18fe9b82bdf5">Smartwatch</a>
+    <h2>Tablet</h2>
+     
+    <i>features of tablest:</i><br>
+    <img src=https://m.media-amazon.com/images/I/312LEWNgh9L._SX300_SY300_QL70_FMwebp_.jpg alt="Tablet" width="400" height="300"><!--it used for image--> <br>
+    <ul><!--it used for unordered list-->
+        <li>Large Touchscreen Display</li>
+        <li>Portability and Lightweight Design</li>
+        <li>Internet Connectivity (Wi-Fi, 4G/5G)</li>
+        <li>App Store Access</li>
+        <li>Multimedia Capabilities (Music, Video, Games)</li>
+        <li>Stylus Support for Drawing and Note-Taking</li>
+        <li>Long Battery Life</li>
+        <li>Camera (Front and Rear)</li>
+    </ul>
+    <hr>
+    <p>Tablets are ideal for media consumption, casual gaming, and light productivity tasks, offering a balance between the portability of smartphones and the larger screen size of laptops.</p>
+    <table border = "1"><!--used for table border-->
+        <tr> <!--used for table row-->
+            <th>Brand</th><!--used for table header-->
+            <th>Model</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>vivo</td>
+            <td>vivo x200pro</td>
+            <td>Rs. 95000</td>
+        </tr>
+        <tr>
+            <td>apple</td>
+            <td>ipad pro</td>
+            <td>Rs. 2,59,000</td>
+        </tr>
+        <tr>
+            <td>samsung</td>
+            <td>tab s9 ultra</td>
+            <td>1,39,999</td>
+        </tr>
+        <tr>
+            <td>apple</td>
+            <td>mackbook m1</td>
+            <td>Rs. 60,000</td>
+            <hr>
+            
+
+    
+</body>
+</html>
